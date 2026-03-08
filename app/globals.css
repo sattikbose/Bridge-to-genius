@@ -1,0 +1,239 @@
+body,
+.offcanvas,
+.modal-body,
+.modal-header {
+  background-image: linear-gradient(
+    90.5deg,
+    rgba(255, 207, 139, 0.5) 1.1%,
+    rgba(255, 207, 139, 1) 81.3%
+  );
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+.todo-box
+{
+  margin-top: 10px;
+  max-height: 65vh;
+  overflow-y: scroll;
+}
+.backbtn{
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+/* .announcement-box{
+  min-height: 40vh;
+} */
+.dbtn {
+  width: fit-content;
+}
+.minheightdiv {
+  min-height: 80vh;
+}
+.fixheight {
+  max-height: 80vh;
+  overflow-y: scroll;
+}
+#mainnav .nav-link:hover {
+  background-color: #e6552b !important;
+  border-radius: 10px !important;
+  font-weight: bold !important;
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+.navbar {
+  background-color: #ffcf8b !important;
+  margin-bottom: 20px;
+}
+.addminheight {
+  margin-top: 10vh !important;
+}
+.topbtn {
+  width: fit-content;
+  height: auto;
+  margin-left: auto;
+  padding: 3px;
+  border: none;
+  color: #e6552b;
+}
+.plogo {
+  max-width: 50px;
+}
+.minheightcard {
+  min-height: 45vh;
+}
+
+/* Custom Scrollbar */
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey;
+  border-radius: 10px;
+  background-color: #ffcf8c;
+}
+.menubtn {
+  background: #e6552b;
+  border: none;
+  color: #ffcf8c;
+  width: fit-content;
+}
+.mobnav {
+  display: none;
+}
+@media only screen and (max-width: 992px) {
+  .pcnav {
+    display: none !important;
+  }
+  .mobnav {
+    display: block;
+  }
+  /* body {
+    margin-top: 45px !important;
+  } */
+  .mainimg {
+    margin-top: -2rem !important;
+  }
+  .addminheight {
+    margin-top: 6vh !important;
+  }
+}
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #e6552b;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #b30000;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+.logo {
+  max-width: 40px;
+  border-radius: 50%;
+}
+/* Right Rotation */
+#animateimg {
+  animation: 2s ease-in-out infinite alternate-reverse both up-down;
+  border-radius: 10px;
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.5s;
+}
+#animateimg:hover {
+  position: relative;
+  transform-style: preserve-3d;
+  animation: 30s linear infinite animate;
+  cursor: pointer;
+}
+@keyframes animate {
+  0% {
+    transform: perspective(1000px) rotateY(0);
+  }
+  100% {
+    transform: perspective(1000px) rotateY(-370deg);
+  }
+}
+/* For Up And Down */
+@-webkit-keyframes up-down {
+  0% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes up-down {
+  0% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
+}
+
+/* For Left Rotation*/
+
+#animateimg2 {
+  animation: 2s ease-in-out infinite alternate-reverse both up-down;
+  border-radius: 10px;
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.5s;
+}
+#animateimg2:hover {
+  position: relative;
+  transform-style: preserve-3d;
+  animation: 30s linear infinite animate2;
+  cursor: pointer;
+}
+@keyframes animate2 {
+  0% {
+    transform: perspective(1000px) rotateY(0);
+  }
+  100% {
+    transform: perspective(1000px) rotateY(370deg);
+  }
+}
+
+/* Centrally Align */
+.inner,
+.outer {
+  width: 100%;
+  height: auto;
+}
+.active,
+.active:hover {
+  background-color: #e6552b !important;
+  border-radius: 10px !important;
+  font-weight: bold !important;
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+.maincard {
+  background-color: #ffe8c6 !important;
+  cursor: pointer;
+  /* min-height: 44vh; */
+  /* transition: transform 0.3s ease; */
+}
+.card {
+  cursor: pointer !important;
+}
+.card:hover {
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset !important;
+}
+
+.outer {
+  display: table;
+  height: 100%;
+}
+.middle {
+  display: table-cell;
+  vertical-align: middle;
+}
+.inner {
+  margin-left: auto;
+  margin-right: auto;
+  height: auto;
+}
+.form-label,
+.modal-title {
+  font-weight: 600 !important;
+}
+input,
+textarea,
+select {
+  background: transparent !important;
+  border: 0.01px solid black !important;
+}
